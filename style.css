@@ -30,11 +30,14 @@ section#telefone {
     transform: translate(-50%, -50%);
     height: 627px;
     width: 311px;
-    background: url('../imagens/iphone-14novo.png') no-repeat;;
+    background: url('../imagens/iphone-14novo.png') no-repeat;
 }
 
 iframe#tela {
     position: relative;
-    top: 50px;
+    top: 14px;
     left: 18px;
+    width: 275px;
+    height: 598px;
+    border-radius: 35px;
 }
